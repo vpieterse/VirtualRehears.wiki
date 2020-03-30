@@ -1,1 +1,0 @@
-# Virtual Choir Business Plan
