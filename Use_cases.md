@@ -16,3 +16,8 @@
 * Enable or disable auto-paging. More detail on auto-paging mode TODO
 * Indicate a relative tempo for playback. It is assumed that concert tempo is encoded in the master score, yet the user may locally indicate a different overall tempo in terms of a percentage for the purpose of note-bashing.
 
+3. Playback. During playback only one full page of the score is shown. In this application we prefer to simulate the situation where the musician is required to perform using a printed score.  
+* Start/pause/stop playback
+* Navigate to a specific spot in the score while playback is stopped.
+* Change the configuration as specified in 2. while playback is stopped.
+* Turn the page during playback. All paging options are available even if auto-paging is enabled and overrides any auto-paging. Paging options TODO
