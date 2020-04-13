@@ -14,5 +14,5 @@ _TODO (Vreda-comment): I am currently involved in trying to support a profession
 ## Producer
 A Producer use VirtualRehears to collaborate with the conductor  to compile rehearsal materials to the satisfaction of the conductor.  The following are basic needs:
 
-_TODO: (Vreda-comment) I am currently involved in trying to support a professional  music producer to provide rehearsal material  to prepare for the above mentioned performance. This experience will contribute largely to the identification of the needs of the producer beyond using his own professional software for the production of the material._
+_TODO: (Vreda-comment) I am currently involved in trying to support a professional  music producer to provide rehearsal material to prepare for the above mentioned performance. This experience will contribute largely to the identification of the needs of the producer beyond using his own professional software for the production of the material._
  

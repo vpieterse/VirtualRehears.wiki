@@ -1,1 +1,1 @@
-# Virtual Choir Business Plan
+# VirtualRehears Business Plan

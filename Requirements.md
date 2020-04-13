@@ -1,1 +1,1 @@
-# Virtual Choir Requirements Specification
+# VirtualRehears Requirements Specification

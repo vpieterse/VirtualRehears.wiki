@@ -1,9 +1,9 @@
-# Virtual Rehearsal
+# Virtual Rehears
 
-Welcome to the VirtualChoir wiki! This wiki hosts the documentation of this project. All collaborators should familiarise themselves with the documentation related to their contributions to the project
+Welcome to the VirtualRehears wiki! This wiki hosts all the documentation of this project. All collaborators should familiarise themselves with the documentation related to their contributions to the project.
 
-* [Business Plan](/vpieterse/VirtualChoir/wiki/Business_Plan)
-* [Requirements Specification](/vpieterse/VirtualChoir/wiki/Requirements)
+* [Business Plan](/vpieterse/VirtualRehears/wiki/Business_Plan)
+* [Requirements Specification](/vpieterse/VirtualRehears/wiki/Requirements)
 * Architectural Design
 * Workflow and testing procedures
 * Coding Standards Specification
