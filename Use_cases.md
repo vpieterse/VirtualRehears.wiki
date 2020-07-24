@@ -13,7 +13,7 @@ The conductor link each track in the score with its own playback sound. These ca
 * Specify the score and track for which the playback sound should apply during playback and specify the sound file to be linked to the track.
 
 ### 3. Configure score
-A user can configure a selected score for personal playback.
+A artist can configure a selected score for personal playback.
 * Select a single track from a list of available tracks in the score (all other tracks are then hidden and muted).
 * Optionally select a staff/part to be emphasised for playback. If a staff/part is emphasised for playback, the volume of this staff will be relatively higher than the rest of the music during playback.
 * Optionally select a staff/part to be emphasised on the score. If a staff/part is emphasised on the score, the particular staff/part is highlighted on the score using a background colour selected by the user. 
