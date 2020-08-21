@@ -17,5 +17,5 @@ A Director use VirtualRehears
 
 ## Producer
 A Producer use VirtualRehears to 
-* To mix the individual contributions of musicians into a vertual performance.
+* To mix the individual contributions of musicians into a virtual performance.
  
