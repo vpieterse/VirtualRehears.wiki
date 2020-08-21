@@ -7,7 +7,7 @@ A Musician use VirtualRehears for the following:
 ## Administrator
 An Administrator use VirtualRehears for the following:
 * To manage users (CRUD)
-* To compile and edit rehearsal material in collaboration with conductors and producers. The material should be created and edited with third party software.
+* To compile and edit rehearsal material in collaboration with directors and producers. The material should be created and edited with third party software.
 
 ## Director
 A Director use VirtualRehears 
